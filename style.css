@@ -8,6 +8,12 @@
    Colours: use the kit's tokens (--ink, --muted, --accent, --line).
    ========================================================= */
 
+/* ----- Netlify's free-plan "Powered by Netlify" badge -----
+   Netlify adds this box to the page on the copy at salim-ad.netlify.app; this hides it there
+   (my choice, knowing the badge is part of Netlify's free plan). GitHub Pages has no badge,
+   so the rule does nothing on salimahmed-dev.github.io. Delete it to show the badge again. */
+#nl-badge-frame { display: none !important; }
+
 /* ----- Intro: the moving ledger lines behind it (hero-art.js) ----- */
 .hero--art { position: relative; isolation: isolate; overflow: hidden; }
 /* the canvas starts under the fixed top bar, so the bar never covers it */
