@@ -2,7 +2,7 @@
 
 My personal portfolio website. I'm a first-year Accounting & Finance student at St. Mary's University in Addis Ababa, learning web development and data analytics.
 
-**Live site:** https://salim-ad.netlify.app
+**Live site:** https://salimahmed-dev.github.io
 
 ![Preview of the portfolio](og-image.png)
 
